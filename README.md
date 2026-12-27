@@ -73,125 +73,120 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
 
 <div align="center">
 
-<!-- A. Programming Languages -->
-<h4>PROGRAMMING LANGUAGES</h4>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,js,ts,java,c&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,js,ts,java,c&theme=light" />
-  <img height="46" src="https://skillicons.dev/icons?i=py,js,ts,java,c&theme=dark" alt="Python, JavaScript, TypeScript, Java, C" />
-</picture>
-
-<br /><br />
-
-<!-- B. Frontend Development -->
-<h4>FRONTEND DEVELOPMENT</h4>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&theme=light" />
-  <img height="46" src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&theme=dark" alt="React, Next.js, HTML5, CSS3, Tailwind CSS, Vite" />
-</picture>
-<p>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" />
-  <img src="https://img.shields.io/badge/Mermaid.js-FF3670?style=flat-square&logo=mermaid&logoColor=white" alt="Mermaid.js" />
-</p>
-
-<br />
-
-<!-- C. Backend & Full Stack Engineering -->
-<h4>BACKEND &amp; FULL STACK ENGINEERING</h4>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,nginx,supabase&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,nginx,supabase&theme=light" />
-  <img height="46" src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,nginx,supabase&theme=dark" alt="Node.js, Express.js, FastAPI, Flask, Nginx, Supabase" />
-</picture>
-<p>
-  <img src="https://img.shields.io/badge/REST_API-0891B2?style=flat-square" alt="REST API" />
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=0F172A" alt="Swagger" />
-  <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" alt="OpenAPI" />
-  <img src="https://img.shields.io/badge/JWT-1E293B?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT Authentication" />
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
-</p>
-
-<br />
-
-<!-- D. AI & Machine Learning (Frameworks, Libraries & Ecosystem Only — No API Providers) -->
-<h4>AI &amp; MACHINE LEARNING</h4>
-<p>
-  <a href="https://huggingface.co/" target="_blank">
-    <img height="44" src="https://huggingface.co/datasets/huggingface/brand-assets/resolve/main/hf-logo.svg" alt="Hugging Face Official Logo" />
-  </a>&nbsp;&nbsp;
-  <img height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" />&nbsp;&nbsp;
-  <img height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" />&nbsp;&nbsp;
-  <img height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" />
-</p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=light" />
-  <img height="46" src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV" />
-</picture>
-<p>
-  <img src="https://img.shields.io/badge/Hugging_Face_Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=0F172A" alt="Hugging Face Transformers" />
-  <img src="https://img.shields.io/badge/XGBoost-1E3A8A?style=flat-square" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/LightGBM-0D9488?style=flat-square" alt="LightGBM" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/SciPy-0F766E?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
-  <img src="https://img.shields.io/badge/Seaborn-3B82F6?style=flat-square" alt="Seaborn" />
-  <img src="https://img.shields.io/badge/Pillow-4F46E5?style=flat-square" alt="Pillow" />
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" />
-</p>
-
-<br />
-
-<!-- E. Generative AI & Agentic AI -->
-<h4>GENERATIVE AI &amp; AGENTIC AI</h4>
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-6D28D9?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge&logo=crewai&logoColor=white" alt="CrewAI" />
-  <img src="https://img.shields.io/badge/LlamaIndex-0284C7?style=for-the-badge" alt="LlamaIndex" />
-  <img src="https://img.shields.io/badge/Ollama-0F172A?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq" />
-  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/LLMs-1E3A8A?style=flat-square" alt="Large Language Models" />
-  <img src="https://img.shields.io/badge/Hybrid_RAG-0891B2?style=flat-square" alt="Retrieval-Augmented Generation" />
-  <img src="https://img.shields.io/badge/Vector_Search-0D9488?style=flat-square" alt="Vector Search" />
-  <img src="https://img.shields.io/badge/Multi--Agent_Systems-5B21B6?style=flat-square" alt="Multi-Agent Systems" />
-  <img src="https://img.shields.io/badge/Embeddings-4F46E5?style=flat-square" alt="Embeddings" />
-  <img src="https://img.shields.io/badge/Model_Orchestration-0F172A?style=flat-square" alt="Model Orchestration" />
-</p>
-
-<br />
-
-<!-- F. Databases & Data Storage -->
-<h4>DATABASES &amp; DATA STORAGE</h4>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,redis&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,redis&theme=light" />
-  <img height="46" src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,redis&theme=dark" alt="PostgreSQL, MongoDB, MySQL, SQLite, Redis" />
-</picture>
-<p>
-  <img src="https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j" />
-  <img src="https://img.shields.io/badge/ChromaDB-6D28D9?style=flat-square" alt="ChromaDB" />
-</p>
-
-<br />
-
-<!-- G. Developer Tools, DevOps & Cloud -->
-<h4>DEVELOPER TOOLS, DEVOPS &amp; CLOUD</h4>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,vscode,postman,aws,vercel,jenkins,ansible,kubernetes&perline=6&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,vscode,postman,aws,vercel,jenkins,ansible,kubernetes&perline=6&theme=light" />
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,vscode,postman,aws,vercel,jenkins,ansible,kubernetes&perline=6&theme=dark" alt="Git, GitHub, GitHub Actions, Docker, Linux, VS Code, Postman, AWS, Vercel, Jenkins, Ansible, Kubernetes" />
-</picture>
-
-<br /><br />
-
-<sub><em>Primary tools are backed by my public repositories; additional frameworks reflect portfolio and coursework familiarity.</em></sub>
+<table>
+  <thead>
+    <tr>
+      <th width="26%" align="left">Category</th>
+      <th width="74%" align="left">Technology Stack</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left" valign="middle"><strong>Languages</strong></td>
+      <td align="left" valign="middle">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,c&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,c&theme=light" />
+          <img height="44" src="https://skillicons.dev/icons?i=ts,js,py,java,c&theme=dark" alt="TypeScript, JavaScript, Python, Java, C" />
+        </picture>
+      </td>
+    </tr>
+    <tr>
+      <td align="left" valign="middle"><strong>Frontend</strong></td>
+      <td align="left" valign="middle">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,html,css&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,html,css&theme=light" />
+          <img height="44" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,html,css&theme=dark" alt="React, Next.js, Tailwind CSS, Bootstrap, HTML5, CSS3" />
+        </picture>
+      </td>
+    </tr>
+    <tr>
+      <td align="left" valign="middle"><strong>Backend</strong></td>
+      <td align="left" valign="middle">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django&theme=light" />
+          <img height="44" src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django&theme=dark" alt="Node.js, Express.js, FastAPI, Flask, Django" />
+        </picture>
+      </td>
+    </tr>
+    <tr>
+      <td align="left" valign="middle"><strong>AI &amp; ML</strong></td>
+      <td align="left" valign="middle">
+        <p>
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" />
+            <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=light" />
+            <img height="44" src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV" />
+          </picture>
+          &nbsp;&nbsp;
+          <a href="https://huggingface.co/" target="_blank">
+            <img height="40" src="https://huggingface.co/datasets/huggingface/brand-assets/resolve/main/hf-logo.svg" alt="Hugging Face" />
+          </a>&nbsp;
+          <img height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" />&nbsp;
+          <img height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" />&nbsp;
+          <img height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" />
+        </p>
+        <p>
+          <img src="https://img.shields.io/badge/Hugging_Face_Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=0F172A" alt="Hugging Face Transformers" />
+          <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+          <img src="https://img.shields.io/badge/XGBoost-1E3A8A?style=flat-square" alt="XGBoost" />
+          <img src="https://img.shields.io/badge/LightGBM-0D9488?style=flat-square" alt="LightGBM" />
+          <img src="https://img.shields.io/badge/SciPy-0F766E?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
+          <img src="https://img.shields.io/badge/Seaborn-3B82F6?style=flat-square" alt="Seaborn" />
+          <img src="https://img.shields.io/badge/Pillow-4F46E5?style=flat-square" alt="Pillow" />
+          <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" />
+        </p>
+      </td>
+    </tr>
+    <tr>
+      <td align="left" valign="middle"><strong>Generative AI &amp; Agentic AI</strong></td>
+      <td align="left" valign="middle">
+        <p>
+          <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+          <img src="https://img.shields.io/badge/LangGraph-6D28D9?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+          <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge&logo=crewai&logoColor=white" alt="CrewAI" />
+          <img src="https://img.shields.io/badge/LlamaIndex-0284C7?style=for-the-badge" alt="LlamaIndex" />
+          <img src="https://img.shields.io/badge/Ollama-0F172A?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+          <img src="https://img.shields.io/badge/ChromaDB-5B21B6?style=for-the-badge" alt="ChromaDB" />
+          <img src="https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
+          <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq" />
+          <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+        </p>
+        <p>
+          <img src="https://img.shields.io/badge/LLMs-1E3A8A?style=flat-square" alt="Large Language Models" />
+          <img src="https://img.shields.io/badge/RAG-0E7490?style=flat-square" alt="Retrieval-Augmented Generation" />
+          <img src="https://img.shields.io/badge/Hybrid_RAG-0891B2?style=flat-square" alt="Hybrid RAG" />
+          <img src="https://img.shields.io/badge/Vector_Search-0D9488?style=flat-square" alt="Vector Search" />
+          <img src="https://img.shields.io/badge/Embeddings-4F46E5?style=flat-square" alt="Embeddings" />
+          <img src="https://img.shields.io/badge/Multi--Agent_Systems-5B21B6?style=flat-square" alt="Multi-Agent Systems" />
+          <img src="https://img.shields.io/badge/Model_Orchestration-0F172A?style=flat-square" alt="Model Orchestration" />
+        </p>
+      </td>
+    </tr>
+    <tr>
+      <td align="left" valign="middle"><strong>Databases</strong></td>
+      <td align="left" valign="middle">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mongodb,sqlite&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mongodb,sqlite&theme=light" />
+          <img height="44" src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite&theme=dark" alt="PostgreSQL, MongoDB, SQLite" />
+        </picture>
+      </td>
+    </tr>
+    <tr>
+      <td align="left" valign="middle"><strong>Tools &amp; Cloud</strong></td>
+      <td align="left" valign="middle">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,azure,aws&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,azure,aws&theme=light" />
+          <img height="44" src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,azure,aws&theme=dark" alt="Git, GitHub, Docker, Linux, VS Code, Postman, Microsoft Azure, AWS" />
+        </picture>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 </div>
 
