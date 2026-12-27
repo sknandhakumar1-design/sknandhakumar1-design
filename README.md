@@ -2,9 +2,9 @@
 
 <!-- Header Banner -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:3B0764,100:0891B2&height=210&section=header&text=Nandha%20Kumar%20S%20K&fontSize=44&fontColor=F8FAFC&fontAlignY=37&desc=AI%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Generative%20AI%20Engineer&descSize=16&descAlignY=58&animation=fadeIn" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4F46E5,100:06B6D4&height=210&section=header&text=Nandha%20Kumar%20S%20K&fontSize=44&fontColor=FFFFFF&fontAlignY=37&desc=AI%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Generative%20AI%20Engineer&descSize=16&descAlignY=58&animation=fadeIn" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:3B0764,100:0891B2&height=210&section=header&text=Nandha%20Kumar%20S%20K&fontSize=44&fontColor=F8FAFC&fontAlignY=37&desc=AI%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Generative%20AI%20Engineer&descSize=16&descAlignY=58&animation=fadeIn" alt="Nandha Kumar S K — AI Engineer, Full Stack Developer, Generative AI Engineer" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117%2C45:3B0764%2C100:0891B2&height=210&section=header&text=Nandha%20Kumar%20S%20K&fontSize=44&fontColor=F8FAFC&fontAlignY=37&desc=AI%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Generative%20AI%20Engineer&descSize=16&descAlignY=58&animation=fadeIn" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A%2C50:4F46E5%2C100:06B6D4&height=210&section=header&text=Nandha%20Kumar%20S%20K&fontSize=44&fontColor=FFFFFF&fontAlignY=37&desc=AI%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Generative%20AI%20Engineer&descSize=16&descAlignY=58&animation=fadeIn" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117%2C45:3B0764%2C100:0891B2&height=210&section=header&text=Nandha%20Kumar%20S%20K&fontSize=44&fontColor=F8FAFC&fontAlignY=37&desc=AI%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Generative%20AI%20Engineer&descSize=16&descAlignY=58&animation=fadeIn" alt="Nandha Kumar S K — AI Engineer, Full Stack Developer, Generative AI Engineer" />
 </picture>
 
 <!-- Clean Typing Tagline (Theme-Aware) -->
@@ -60,9 +60,9 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
 <p><sub>Core technologies I reach for when building full-stack and AI products.</sub></p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,nodejs,nextjs,express,py&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,ts,nodejs,nextjs,express,py&theme=light" />
-  <img height="48" src="https://skillicons.dev/icons?i=react,ts,nodejs,nextjs,express,py&theme=dark" alt="Daily Drivers: React, TypeScript, Node.js, Next.js, Express.js, Python" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cnodejs%2Cnextjs%2Cexpress%2Cpy&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cnodejs%2Cnextjs%2Cexpress%2Cpy&theme=light" />
+  <img height="48" src="https://skillicons.dev/icons?i=react%2Cts%2Cnodejs%2Cnextjs%2Cexpress%2Cpy&theme=dark" alt="Daily Drivers: React, TypeScript, Node.js, Next.js, Express.js, Python" />
 </picture>
 
 </div>
@@ -85,9 +85,9 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
       <td align="left" valign="middle"><strong>Languages</strong></td>
       <td align="left" valign="middle">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,java,js,c&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,js,c&theme=light" />
-          <img height="44" src="https://skillicons.dev/icons?i=py,java,js,c&theme=dark" alt="Python, Java, JavaScript, C" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjava%2Cjs%2Cc&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cjava%2Cjs%2Cc&theme=light" />
+          <img height="44" src="https://skillicons.dev/icons?i=py%2Cjava%2Cjs%2Cc&theme=dark" alt="Python, Java, JavaScript, C" />
         </picture>
         &nbsp;
         <img height="28" src="https://img.shields.io/badge/SQL-1E3A8A?style=for-the-badge" alt="SQL" />
@@ -97,9 +97,9 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
       <td align="left" valign="middle"><strong>Frontend</strong></td>
       <td align="left" valign="middle">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,html,css&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,html,css&theme=light" />
-          <img height="44" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,html,css&theme=dark" alt="React, Next.js, Tailwind CSS, Bootstrap, HTML5, CSS3" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cbootstrap%2Chtml%2Ccss&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cbootstrap%2Chtml%2Ccss&theme=light" />
+          <img height="44" src="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cbootstrap%2Chtml%2Ccss&theme=dark" alt="React, Next.js, Tailwind CSS, Bootstrap, HTML5, CSS3" />
         </picture>
       </td>
     </tr>
@@ -107,9 +107,9 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
       <td align="left" valign="middle"><strong>Backend</strong></td>
       <td align="left" valign="middle">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,fastify,flask,django&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,fastify,flask,django&theme=light" />
-          <img height="44" src="https://skillicons.dev/icons?i=nodejs,express,fastapi,fastify,flask,django&theme=dark" alt="Node.js, Express.js, FastAPI, Fastify, Flask, Django" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi%2Cfastify%2Cflask%2Cdjango&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi%2Cfastify%2Cflask%2Cdjango&theme=light" />
+          <img height="44" src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi%2Cfastify%2Cflask%2Cdjango&theme=dark" alt="Node.js, Express.js, FastAPI, Fastify, Flask, Django" />
         </picture>
       </td>
     </tr>
@@ -118,9 +118,9 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
       <td align="left" valign="middle">
         <p>
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" />
-            <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=light" />
-            <img height="44" src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV" />
+            <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch%2Ctensorflow%2Csklearn%2Copencv&theme=dark" />
+            <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch%2Ctensorflow%2Csklearn%2Copencv&theme=light" />
+            <img height="44" src="https://skillicons.dev/icons?i=pytorch%2Ctensorflow%2Csklearn%2Copencv&theme=dark" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV" />
           </picture>
           &nbsp;&nbsp;
           <a href="https://huggingface.co/" target="_blank">
@@ -171,9 +171,9 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
       <td align="left" valign="middle"><strong>Databases</strong></td>
       <td align="left" valign="middle">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mongodb,sqlite&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mongodb,sqlite&theme=light" />
-          <img height="44" src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite&theme=dark" alt="PostgreSQL, MongoDB, SQLite" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmongodb%2Csqlite&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Cmongodb%2Csqlite&theme=light" />
+          <img height="44" src="https://skillicons.dev/icons?i=postgres%2Cmongodb%2Csqlite&theme=dark" alt="PostgreSQL, MongoDB, SQLite" />
         </picture>
       </td>
     </tr>
@@ -185,9 +185,9 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
         </a>
         &nbsp;
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode,docker,aws,github,git&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode,docker,aws,github,git&theme=light" />
-          <img height="44" src="https://skillicons.dev/icons?i=vscode,docker,aws,github,git&theme=dark" alt="Visual Studio Code, Docker, AWS, GitHub, Git" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode%2Cdocker%2Caws%2Cgithub&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode%2Cdocker%2Caws%2Cgithub&theme=light" />
+          <img height="44" src="https://skillicons.dev/icons?i=vscode%2Cdocker%2Caws%2Cgithub&theme=dark" alt="Visual Studio Code, Docker, AWS, GitHub" />
         </picture>
       </td>
     </tr>
@@ -385,9 +385,9 @@ Selected **public repositories** demonstrating end-to-end engineering across AI 
   </picture>
   &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sknandhakumar1-design&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=E2E8F0&exclude_repo=shelfiq,Pulse-Real-Time-Usage-Tracking-and-Subscription-Billing-Platform,AgentOps-Platform-LLM-agent-observability-" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sknandhakumar1-design&layout=compact&langs_count=6&hide_border=true&bg_color=FFFFFF&title_color=1E3A8A&text_color=1E293B&exclude_repo=shelfiq,Pulse-Real-Time-Usage-Tracking-and-Subscription-Billing-Platform,AgentOps-Platform-LLM-agent-observability-" />
-    <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sknandhakumar1-design&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=E2E8F0&exclude_repo=shelfiq,Pulse-Real-Time-Usage-Tracking-and-Subscription-Billing-Platform,AgentOps-Platform-LLM-agent-observability-" alt="Most used programming languages for sknandhakumar1-design" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sknandhakumar1-design&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=E2E8F0&exclude_repo=shelfiq%2CPulse-Real-Time-Usage-Tracking-and-Subscription-Billing-Platform%2CAgentOps-Platform-LLM-agent-observability-" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sknandhakumar1-design&layout=compact&langs_count=6&hide_border=true&bg_color=FFFFFF&title_color=1E3A8A&text_color=1E293B&exclude_repo=shelfiq%2CPulse-Real-Time-Usage-Tracking-and-Subscription-Billing-Platform%2CAgentOps-Platform-LLM-agent-observability-" />
+    <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sknandhakumar1-design&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=E2E8F0&exclude_repo=shelfiq%2CPulse-Real-Time-Usage-Tracking-and-Subscription-Billing-Platform%2CAgentOps-Platform-LLM-agent-observability-" alt="Most used programming languages for sknandhakumar1-design" />
   </picture>
 </p>
 
@@ -463,9 +463,9 @@ Selected **public repositories** demonstrating end-to-end engineering across AI 
 <sub><em>Build systems that stay honest when uncertain, clear when complex, and useful in practice.</em></sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:3B0764,100:0D1117&height=95&section=footer" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4F46E5,100:0F172A&height=95&section=footer" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:3B0764,100:0D1117&height=95&section=footer" alt="Footer wave graphic" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2%2C50:3B0764%2C100:0D1117&height=95&section=footer" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4%2C50:4F46E5%2C100:0F172A&height=95&section=footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2%2C50:3B0764%2C100:0D1117&height=95&section=footer" alt="Footer wave graphic" />
 </picture>
 
 </div>
