@@ -60,9 +60,9 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
 <p><sub>Core technologies I reach for when building full-stack and AI products.</sub></p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,js,py,nextjs,nodejs,express,fastapi,git,vscode&perline=10&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,ts,js,py,nextjs,nodejs,express,fastapi,git,vscode&perline=10&theme=light" />
-  <img height="48" src="https://skillicons.dev/icons?i=react,ts,js,py,nextjs,nodejs,express,fastapi,git,vscode&perline=10&theme=dark" alt="Daily Drivers: React, TypeScript, JavaScript, Python, Next.js, Node.js, Express.js, FastAPI, Git, VS Code" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,nodejs,nextjs,express,py&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,ts,nodejs,nextjs,express,py&theme=light" />
+  <img height="48" src="https://skillicons.dev/icons?i=react,ts,nodejs,nextjs,express,py&theme=dark" alt="Daily Drivers: React, TypeScript, Node.js, Next.js, Express.js, Python" />
 </picture>
 
 </div>
@@ -85,10 +85,12 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
       <td align="left" valign="middle"><strong>Languages</strong></td>
       <td align="left" valign="middle">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,c&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,c&theme=light" />
-          <img height="44" src="https://skillicons.dev/icons?i=ts,js,py,java,c&theme=dark" alt="TypeScript, JavaScript, Python, Java, C" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,py,java,js,c&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,py,java,js,c&theme=light" />
+          <img height="44" src="https://skillicons.dev/icons?i=ts,py,java,js,c&theme=dark" alt="TypeScript, Python, Java, JavaScript, C" />
         </picture>
+        &nbsp;
+        <img height="28" src="https://img.shields.io/badge/SQL-1E3A8A?style=for-the-badge" alt="SQL" />
       </td>
     </tr>
     <tr>
@@ -176,12 +178,16 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
       </td>
     </tr>
     <tr>
-      <td align="left" valign="middle"><strong>Tools &amp; Cloud</strong></td>
+      <td align="left" valign="middle"><strong>Tools &amp; DevOps</strong></td>
       <td align="left" valign="middle">
+        <a href="https://docs.anthropic.com/en/docs/claude-code/overview" target="_blank">
+          <img height="28" src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+        </a>
+        &nbsp;
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,azure,aws&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,azure,aws&theme=light" />
-          <img height="44" src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,azure,aws&theme=dark" alt="Git, GitHub, Docker, Linux, VS Code, Postman, Microsoft Azure, AWS" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode,docker,aws,github,git&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode,docker,aws,github,git&theme=light" />
+          <img height="44" src="https://skillicons.dev/icons?i=vscode,docker,aws,github,git&theme=dark" alt="Visual Studio Code, Docker, AWS, GitHub, Git" />
         </picture>
       </td>
     </tr>
