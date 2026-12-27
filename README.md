@@ -85,9 +85,9 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
       <td align="left" valign="middle"><strong>Languages</strong></td>
       <td align="left" valign="middle">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,py,java,js,c&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,py,java,js,c&theme=light" />
-          <img height="44" src="https://skillicons.dev/icons?i=ts,py,java,js,c&theme=dark" alt="TypeScript, Python, Java, JavaScript, C" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,java,js,c&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,js,c&theme=light" />
+          <img height="44" src="https://skillicons.dev/icons?i=py,java,js,c&theme=dark" alt="Python, Java, JavaScript, C" />
         </picture>
         &nbsp;
         <img height="28" src="https://img.shields.io/badge/SQL-1E3A8A?style=for-the-badge" alt="SQL" />
@@ -107,9 +107,9 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
       <td align="left" valign="middle"><strong>Backend</strong></td>
       <td align="left" valign="middle">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django&theme=light" />
-          <img height="44" src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django&theme=dark" alt="Node.js, Express.js, FastAPI, Flask, Django" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,fastify,flask,django&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,fastapi,fastify,flask,django&theme=light" />
+          <img height="44" src="https://skillicons.dev/icons?i=nodejs,express,fastapi,fastify,flask,django&theme=dark" alt="Node.js, Express.js, FastAPI, Fastify, Flask, Django" />
         </picture>
       </td>
     </tr>
