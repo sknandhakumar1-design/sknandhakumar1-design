@@ -1,11 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117%2C45:3B0764%2C100:0891B2&height=210&section=header&text=Nandha%20Kumar%20S%20K&fontSize=44&fontColor=F8FAFC&fontAlignY=37&desc=AI%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Generative%20AI%20Engineer&descSize=16&descAlignY=58&animation=fadeIn" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A%2C50:4F46E5%2C100:06B6D4&height=210&section=header&text=Nandha%20Kumar%20S%20K&fontSize=44&fontColor=FFFFFF&fontAlignY=37&desc=AI%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Generative%20AI%20Engineer&descSize=16&descAlignY=58&animation=fadeIn" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117%2C45:3B0764%2C100:0891B2&height=210&section=header&text=Nandha%20Kumar%20S%20K&fontSize=44&fontColor=F8FAFC&fontAlignY=37&desc=AI%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Generative%20AI%20Engineer&descSize=16&descAlignY=58&animation=fadeIn" alt="Nandha Kumar S K — AI Engineer, Full Stack Developer, Generative AI Engineer" />
-</picture>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:3B0764,100:0891B2&height=210&section=header&text=Nandha%20Kumar%20S%20K&fontSize=44&fontColor=F8FAFC&fontAlignY=37&desc=AI%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Generative%20AI%20Engineer&descSize=16&descAlignY=58&animation=fadeIn" alt="Nandha Kumar S K — AI Engineer, Full Stack Developer, Generative AI Engineer" />
 
 <!-- Clean Typing Tagline (Theme-Aware) -->
 <picture>
@@ -59,11 +55,17 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
 
 <p><sub>Core technologies I reach for when building full-stack and AI products.</sub></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cnodejs%2Cnextjs%2Cexpress%2Cpy&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cnodejs%2Cnextjs%2Cexpress%2Cpy&theme=light" />
-  <img height="48" src="https://skillicons.dev/icons?i=react%2Cts%2Cnodejs%2Cnextjs%2Cexpress%2Cpy&theme=dark" alt="Daily Drivers: React, TypeScript, Node.js, Next.js, Express.js, Python" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react&theme=light" /><img height="48" src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" /></picture>
+&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts&theme=light" /><img height="48" src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" /></picture>
+&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs&theme=light" /><img height="48" src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" /></picture>
+&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs&theme=light" /><img height="48" src="https://skillicons.dev/icons?i=nextjs&theme=dark" alt="Next.js" /></picture>
+&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=express&theme=light" /><img height="48" src="https://skillicons.dev/icons?i=express&theme=dark" alt="Express.js" /></picture>
+&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py&theme=light" /><img height="48" src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" /></picture>
 
 </div>
 
@@ -84,11 +86,13 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
     <tr>
       <td align="left" valign="middle"><strong>Languages</strong></td>
       <td align="left" valign="middle">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjava%2Cjs%2Cc&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cjava%2Cjs%2Cc&theme=light" />
-          <img height="44" src="https://skillicons.dev/icons?i=py%2Cjava%2Cjs%2Cc&theme=dark" alt="Python, Java, JavaScript, C" />
-        </picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=c&theme=dark" alt="C" /></picture>
         &nbsp;
         <img height="28" src="https://img.shields.io/badge/SQL-1E3A8A?style=for-the-badge" alt="SQL" />
       </td>
@@ -96,32 +100,46 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
     <tr>
       <td align="left" valign="middle"><strong>Frontend</strong></td>
       <td align="left" valign="middle">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cbootstrap%2Chtml%2Ccss&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cbootstrap%2Chtml%2Ccss&theme=light" />
-          <img height="44" src="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cbootstrap%2Chtml%2Ccss&theme=dark" alt="React, Next.js, Tailwind CSS, Bootstrap, HTML5, CSS3" />
-        </picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=nextjs&theme=dark" alt="Next.js" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tailwind&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tailwind&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind CSS" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=bootstrap&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=bootstrap&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=bootstrap&theme=dark" alt="Bootstrap" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML5" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=css&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=css&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS3" /></picture>
       </td>
     </tr>
     <tr>
       <td align="left" valign="middle"><strong>Backend</strong></td>
       <td align="left" valign="middle">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi%2Cfastify%2Cflask%2Cdjango&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi%2Cfastify%2Cflask%2Cdjango&theme=light" />
-          <img height="44" src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi%2Cfastify%2Cflask%2Cdjango&theme=dark" alt="Node.js, Express.js, FastAPI, Fastify, Flask, Django" />
-        </picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=express&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=express&theme=dark" alt="Express.js" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastify&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastify&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=fastify&theme=dark" alt="Fastify" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flask&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flask&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=flask&theme=dark" alt="Flask" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=django&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=django&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=django&theme=dark" alt="Django" /></picture>
       </td>
     </tr>
     <tr>
       <td align="left" valign="middle"><strong>AI &amp; ML</strong></td>
       <td align="left" valign="middle">
         <p>
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch%2Ctensorflow%2Csklearn%2Copencv&theme=dark" />
-            <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch%2Ctensorflow%2Csklearn%2Copencv&theme=light" />
-            <img height="44" src="https://skillicons.dev/icons?i=pytorch%2Ctensorflow%2Csklearn%2Copencv&theme=dark" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV" />
-          </picture>
+          <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" /></picture>
+          &nbsp;
+          <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tensorflow&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tensorflow&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=tensorflow&theme=dark" alt="TensorFlow" /></picture>
+          &nbsp;
+          <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=sklearn&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=sklearn&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=sklearn&theme=dark" alt="Scikit-learn" /></picture>
+          &nbsp;
+          <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=opencv&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=opencv&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV" /></picture>
           &nbsp;&nbsp;
           <a href="https://huggingface.co/" target="_blank">
             <img height="40" src="https://huggingface.co/datasets/huggingface/brand-assets/resolve/main/hf-logo.svg" alt="Hugging Face" />
@@ -170,11 +188,11 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
     <tr>
       <td align="left" valign="middle"><strong>Databases</strong></td>
       <td align="left" valign="middle">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmongodb%2Csqlite&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Cmongodb%2Csqlite&theme=light" />
-          <img height="44" src="https://skillicons.dev/icons?i=postgres%2Cmongodb%2Csqlite&theme=dark" alt="PostgreSQL, MongoDB, SQLite" />
-        </picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=sqlite&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=sqlite&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=sqlite&theme=dark" alt="SQLite" /></picture>
       </td>
     </tr>
     <tr>
@@ -184,11 +202,13 @@ My recent work spans **LLM applications**, **hybrid Retrieval-Augmented Generati
           <img height="28" src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
         </a>
         &nbsp;
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode%2Cdocker%2Caws%2Cgithub&theme=dark" />
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode%2Cdocker%2Caws%2Cgithub&theme=light" />
-          <img height="44" src="https://skillicons.dev/icons?i=vscode%2Cdocker%2Caws%2Cgithub&theme=dark" alt="Visual Studio Code, Docker, AWS, GitHub" />
-        </picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Visual Studio Code" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS" /></picture>
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=github&theme=light" /><img height="44" src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></picture>
       </td>
     </tr>
   </tbody>
@@ -384,11 +404,7 @@ Selected **public repositories** demonstrating end-to-end engineering across AI 
     <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=sknandhakumar1-design&show_icons=true&hide_border=true&hide_rank=true&bg_color=0D1117&title_color=22D3EE&icon_color=8B5CF6&text_color=E2E8F0" alt="GitHub statistics for sknandhakumar1-design" />
   </picture>
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sknandhakumar1-design&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=E2E8F0&exclude_repo=shelfiq%2CPulse-Real-Time-Usage-Tracking-and-Subscription-Billing-Platform%2CAgentOps-Platform-LLM-agent-observability-" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sknandhakumar1-design&layout=compact&langs_count=6&hide_border=true&bg_color=FFFFFF&title_color=1E3A8A&text_color=1E293B&exclude_repo=shelfiq%2CPulse-Real-Time-Usage-Tracking-and-Subscription-Billing-Platform%2CAgentOps-Platform-LLM-agent-observability-" />
-    <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sknandhakumar1-design&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=E2E8F0&exclude_repo=shelfiq%2CPulse-Real-Time-Usage-Tracking-and-Subscription-Billing-Platform%2CAgentOps-Platform-LLM-agent-observability-" alt="Most used programming languages for sknandhakumar1-design" />
-  </picture>
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sknandhakumar1-design&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=0891B2&text_color=64748B&exclude_repo=shelfiq,Pulse-Real-Time-Usage-Tracking-and-Subscription-Billing-Platform,AgentOps-Platform-LLM-agent-observability-" alt="Most used programming languages for sknandhakumar1-design" />
 </p>
 
 <!-- Contribution Streak & Activity Distribution -->
@@ -462,10 +478,6 @@ Selected **public repositories** demonstrating end-to-end engineering across AI 
 
 <sub><em>Build systems that stay honest when uncertain, clear when complex, and useful in practice.</em></sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2%2C50:3B0764%2C100:0D1117&height=95&section=footer" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4%2C50:4F46E5%2C100:0F172A&height=95&section=footer" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2%2C50:3B0764%2C100:0D1117&height=95&section=footer" alt="Footer wave graphic" />
-</picture>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:3B0764,100:0D1117&height=95&section=footer" alt="Footer wave graphic" />
 
 </div>
